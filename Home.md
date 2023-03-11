@@ -1,4 +1,5 @@
 # PROYECTO FATALITY STORE-BASE DE DATOS
 ## LAURA RODRIGUEZ<BR>CRISTIAN VARGAS<BR>FERNANDO MORENO.
-![](http://www.quantumbabylon.org/uploads/1/2/4/5/124509259/4-6028446681127716513_orig.jpg)
+![image](https://user-images.githubusercontent.com/125757945/224503946-6ed848e2-ac3a-4e44-b1bb-7b648e3cfe29.png)
+
 
