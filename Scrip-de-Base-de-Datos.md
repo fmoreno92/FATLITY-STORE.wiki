@@ -81,6 +81,10 @@ TRUNCATE TipoProducto;
 TRUNCATE Direccion;
 TRUNCATE Vendedor;
 TRUNCATE Bodega;
+TRUNCATE Cliente;
+TRUNCATE Pedido;
+TRUNCATE Producto;
+TRUNCATE Inventario;
 
 SET FOREIGN_KEY_CHECKS = 1;
 
