@@ -6,12 +6,9 @@
 
 # Consulta
 
-![image](https://github.com/mivegaunisalle/Estudiantes/assets/125758056/cbc208e7-46e6-45f3-b025-12404a471699)
-
 
 # Resultado
 
-![image](https://github.com/mivegaunisalle/Estudiantes/assets/125758056/c1b41830-33eb-4b44-aaca-e442acd1c6e7)
 
 
 # Segundo enunciado
@@ -24,11 +21,41 @@
 
 |Titulo          |Descripción                        |
 |-------------------------|-------------------------------|
-|¿Que clientes compraron películas de Disney?                   | Se presentará el listado de los clientes que compraron peliculas de Disney <br> - Nombre del Cliente <br> - Pelicula <br>|
+|¿Que clientes compraron películas de Disney?                   | Se presentará el listado de los clientes que compraron peliculas de Disney <br> - Nombre del Cliente <br> - Dirección <br>- Pelicula <br>|
+
+# Consulta
+
+![image](https://github.com/fmoreno92/FATLITY-STORE/assets/125757945/029fd021-9f22-45f2-811a-96a9992c6c82)
+
+# Resultado
+
+![image](https://github.com/fmoreno92/FATLITY-STORE/assets/125757945/d0600d0f-daa2-4a29-9ea5-f6b9bb679326)
+
+
 
 # Cuarto enunciado
 
 |Titulo          |Descripción                        |
 |-------------------------|-------------------------------|
-|¿Cuantos productos fueron vendidos en total?                   | Se presentará el listado de todos los producto que se han vendido <br> - Nombre del producto <br> - Sumatoria <br>|
+|¿Cuantos productos fueron vendidos en total?                   | Se presentará el listado de todos los producto que se han vendido <br> - Sumatoria cantidad vendida<br>|
 
+# Consulta
+![image](https://github.com/fmoreno92/FATLITY-STORE/assets/125757945/e05c84d7-dde0-427e-9a4e-ce1448d21188)
+
+
+# Resultado
+![image](https://github.com/fmoreno92/FATLITY-STORE/assets/125757945/7f87d318-82be-4b4b-970a-0449d886913d)
+
+
+# Quinto enunciado
+
+|Titulo          |Descripción                        |
+|-------------------------|-------------------------------|
+|Traer todos los clientes que el Nombre empiece por “P”                   | Se presentará el listado de todos los clientes que tengan un nombre que empiece por la letra "P" <br> - Nombre del cliente <br>|
+
+# Consulta
+![image](https://github.com/fmoreno92/FATLITY-STORE/assets/125757945/6ac5cd45-b92d-44a2-ba27-2083df735bd3)
+
+
+# Resultado
+![image](https://github.com/fmoreno92/FATLITY-STORE/assets/125757945/71d24da5-d4bd-4ed6-9bf4-422237627d06)
