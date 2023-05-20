@@ -2,17 +2,14 @@
 
 | Nombre | Asignatura |
 | ------ | -------------------- |
-|Proyecto del Profesor| Bases de Datos|
+|Fatality Store| Bases de Datos|
 
 ## Conformación
 
 | Apellidos | Nombres | Correo @uniandes | Usuario de GitHub | 
 | --------- | ------- | ---------------- | ----------------- | 
-|VEGA RUIZ|MIGUEL ANGEL|m.vegar@uniandes.edu.co|https://github.com/mvegaruniandes|  
+|MORENO MUNAR|FERNANDO|fmoreno65@unisalle.edu.co||  
+|RODRIGUEZ ENCISO|LAURA XIMENA|lariguez04@unisalle.edu.co||  
+|VARGAS RUEDA|CRISTIAN YADIR|CVARGAS86@unisalle.edu.co|| 
 
-![javier-trueba-iQPr1XkF5F0-unsplash](https://github.com/mivegaunisalle/Estudiantes/assets/125758056/6e5a1f6e-f716-4090-9dfe-c956c6447ee2)
 
-
-- Reportes
-
-- Documentos
