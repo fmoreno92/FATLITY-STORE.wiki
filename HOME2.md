@@ -1,4 +1,4 @@
-# PROYECTO ESTUDIANTES
+# FATALITY STORE
 
 | Nombre | Asignatura |
 | ------ | -------------------- |
