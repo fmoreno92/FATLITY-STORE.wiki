@@ -2,12 +2,14 @@
 
 |Titulo          |Descripción                        |
 |-------------------------|-------------------------------|
-|¿Cual es el precio promedio de los comics de Fatality store?| Se presentara el resultado del precio promedio de los comic vendido en Fatality Store <br> - Nombre <br> - Precio <br> 
+|¿Cual es el precio promedio de los comics de Fatality store?| Se presentara el resultado del precio promedio de los comic vendido en Fatality Store <br> - Precio <br> 
 
 # Consulta
+![image](https://github.com/fmoreno92/FATLITY-STORE/assets/125757945/84fb8a15-bffe-4403-8081-f15617562b8a)
 
 
 # Resultado
+![image](https://github.com/fmoreno92/FATLITY-STORE/assets/125757945/6bd588dc-4c5a-41f7-95f2-398213d39c36)
 
 
 
