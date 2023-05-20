@@ -2,7 +2,7 @@
 
 |Titulo          |Descripción                        |
 |-------------------------|-------------------------------|
-|Consultar el listado de estudiantes por curso                   | Se presentará el listado de los clientes para venta de productos de colección: <br> - Nombre del Cliente <br> - Producto <br> - Precio|
+|¿Cual es el precio promedio de los comics de Fatality store?| Se presentara el resultado del precio promedio de los comic vendido en Fatality Store <br> - Nombre <br> - Precio <br> 
 
 # Consulta
 
@@ -16,12 +16,19 @@
 
 # Segundo enunciado
 
-|Titulo          |Descripción                        |
+|Titulo         |Descripción                        |
 |-------------------------|-------------------------------|
-|Consultar el listado de estudiantes por curso                   | Se presentará el listado de los clientes para venta de productos de colección: <br> - Nombre del Cliente <br> - Producto <br> - Precio|
+|¿Cuantas figuras de acción tenemos en inventario?                  | Se presentara un listado con todas las figuras que se encuentran en inventario <br> - Figura <br> - Total referencias <br>|
 
 # Tercer enunciado
 
 |Titulo          |Descripción                        |
 |-------------------------|-------------------------------|
-|Consultar el listado de estudiantes por curso                   | Se presentará el listado de los clientes para venta de productos de colección: <br> - Nombre del Cliente <br> - Producto <br> - Precio|
+|¿Que clientes compraron películas de Disney?                   | Se presentará el listado de los clientes que compraron peliculas de Disney <br> - Nombre del Cliente <br> - Pelicula <br>|
+
+# Cuarto enunciado
+
+|Titulo          |Descripción                        |
+|-------------------------|-------------------------------|
+|¿Cuantos productos fueron vendidos en total?                   | Se presentará el listado de todos los producto que se han vendido <br> - Nombre del producto <br> - Sumatoria <br>|
+
