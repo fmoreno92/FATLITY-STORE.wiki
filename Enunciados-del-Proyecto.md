@@ -2,7 +2,7 @@
 
 |Titulo          |Descripción                        |
 |-------------------------|-------------------------------|
-|¿Cual es el precio promedio de los comics de Fatality store?| Se presentara el resultado del precio promedio de los comic vendido en Fatality Store <br> - Precio <br> 
+|¿Cual es el precio promedio de los comics accion  de Fatality store?| Se presentara el resultado del precio promedio de los comics accion vendidos en Fatality Store <br> - Precio <br> 
 
 # Consulta
 ![image](https://github.com/fmoreno92/FATLITY-STORE/assets/125757945/84fb8a15-bffe-4403-8081-f15617562b8a)
@@ -17,13 +17,21 @@
 
 |Titulo         |Descripción                        |
 |-------------------------|-------------------------------|
-|¿Cuantas figuras de acción tenemos en inventario?                  | Se presentara un listado con todas las figuras que se encuentran en inventario <br> - Figura <br> - Total referencias <br>|
+|¿Cuantas peliculas de Frozen 2 tenemos en el inventario?                  | Se presentara un listado de cuentas peliculas de Frozen 2 se tienen en el  inventario <br> - Figura <br> - Total referencias <br>|
+
+# Consulta
+![image](https://github.com/fmoreno92/FATLITY-STORE/assets/125757945/c935936c-4ff3-4ce7-bd91-e47492468102)
+
+
+# Resultado
+![image](https://github.com/fmoreno92/FATLITY-STORE/assets/125757945/53b99174-7234-4351-aaf6-693a9e03c7bd)
+
 
 # Tercer enunciado
 
 |Titulo          |Descripción                        |
 |-------------------------|-------------------------------|
-|¿Que clientes compraron películas de Disney?                   | Se presentará el listado de los clientes que compraron peliculas de Disney <br> - Nombre del Cliente <br> - Dirección <br>- Pelicula <br>|
+|¿Que clientes compraron películas de Accion?                   | Se presentará el listado de los clientes que compraron peliculas de accion <br> - Nombre del Cliente <br> - Dirección <br>- Pelicula <br>|
 
 # Consulta
 
